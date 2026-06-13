@@ -55,3 +55,7 @@ logs/
 
 # PyCharm
 *.iml
+
+# Project-specific
+output-screenshots/
+*.sqlite3
